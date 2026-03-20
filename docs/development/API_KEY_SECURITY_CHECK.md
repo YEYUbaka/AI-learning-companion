@@ -19,11 +19,11 @@
 
 ### 3. 已知泄露的 API Key 检查
 检查了以下 5 个已知泄露的 API key：
-- ❌ `[REDACTED_API_KEY]` (DeepSeek) - **未找到**
-- ❌ `[REDACTED_API_KEY]` (文心一言) - **未找到**
-- ❌ `[REDACTED_API_KEY]` (星火) - **未找到**
-- ❌ `[REDACTED_API_KEY]` (智谱清言) - **未找到**
-- ❌ `[REDACTED_API_KEY]` (Kimi) - **未找到**
+- ❌ `sk-` (DeepSeek) - **未找到**
+- ❌ `bce-` (文心一言) - **未找到**
+- ❌ `` (星火) - **未找到**
+- ❌ `` (智谱清言) - **未找到**
+- ❌ `sk-` (Kimi) - **未找到**
 
 ### 4. 临时清理脚本
 - ✅ 已删除 `clean_api_keys.sh` 和 `clean_history.py`（这些脚本包含 API key 仅用于清理目的）
@@ -64,6 +64,6 @@ grep -r "sk-[a-zA-Z0-9]{40,}" . --exclude-dir=node_modules
 git log --all --full-history -p | grep -E "sk-|bce-v3"
 
 # 检查特定密钥
-git log --all --full-history -p | grep "[REDACTED_API_KEY]"
+git log --all --full-history -p | grep "sk-"
 ```
 
